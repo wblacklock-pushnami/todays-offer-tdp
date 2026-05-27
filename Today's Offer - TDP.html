@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <meta name="description" content="Today's top offer from SampleKings: claim your KFC reward before the timer runs out. Finger-lickin' good, on us.">
+    <title>Today's Top Offer | SampleKings</title>
+    <link rel="icon" type="image/png" href="samplekings_favicon.png">
+    <link rel="preload" as="image" href="KFC_Box_Feasts_Items.jpg" fetchpriority="high">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --kfc-red: #E4002B;
+            --kfc-red-dark: #B30021;
+            --kfc-red-deep: #8A0019;
+            --kfc-yellow: #FFC72C;
+            --kfc-yellow-dark: #E6A800;
+            --ink: #131313;
+            --ink-soft: #4A4A4A;
+            --muted: #6B6B6B;
+            --card: #FFFEFB;
+            --line: #EAE6E0;
+            --on-red: #FFFAF2;
+            --radius-sm: 6px;
+            --radius-md: 12px;
+            --radius-lg: 20px;
+            --shadow-md: 0 12px 32px rgba(89, 0, 16, 0.18), 0 2px 6px rgba(89, 0, 16, 0.12);
+            --shadow-card: 0 24px 60px rgba(89, 0, 16, 0.22), 0 6px 14px rgba(89, 0, 16, 0.12);
+            --shadow-cta: 0 8px 20px rgba(228, 0, 43, 0.35), 0 2px 4px rgba(228, 0, 43, 0.18);
+            --ease: cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        * { box-sizing: border-box; }
+
+        html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+            color: var(--on-red);
+            background: var(--kfc-red);
+            line-height: 1.5;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            text-rendering: optimizeLegibility;
+            font-feature-settings: "kern", "liga", "calt";
+        }
+
+        ::selection { background: var(--kfc-yellow); color: var(--ink); }
+        ::-moz-selection { background: var(--kfc-yellow); color: var(--ink); }
+
+        img { max-width: 100%; height: auto; display: block; }
+
+        a { color: var(--kfc-yellow); text-decoration: none; }
+
+        .cta, .nav-cta, .site-logo, .skip-link, .site-header {
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            user-select: none;
+        }
+
+        /* Skip-link: visible only when keyboard-focused */
+        .skip-link {
+            position: absolute;
+            top: -100px;
+            left: 8px;
+            background: var(--kfc-yellow);
+            color: var(--ink);
+            padding: 10px 16px;
+            border-radius: 4px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            font-size: 13px;
+            z-index: 100;
+            transition: top 220ms var(--ease);
+        }
+        .skip-link:focus,
+        .skip-link:focus-visible {
+            top: 8px;
+            outline: 2px solid var(--ink);
+            outline-offset: 2px;
+            color: var(--ink);
+            text-decoration: none;
+        }
+
+        /* ── Sticky navbar (white with KFC-red accent strip) ── */
+        .site-header {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            z-index: 50;
+            background: rgba(255, 254, 251, 0.96);
+            backdrop-filter: saturate(180%) blur(10px);
+            -webkit-backdrop-filter: saturate(180%) blur(10px);
+            border-bottom: 4px solid var(--kfc-red);
+            box-shadow: 0 2px 12px rgba(89, 0, 16, 0.08);
+        }
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            min-height: 80px;
+        }
+        .site-logo {
+            display: inline-flex;
+            align-items: center;
+            min-height: 44px;
+            padding: 4px 0;
+        }
+        .site-logo img {
+            display: block;
+            height: 52px;
+            width: auto;
+            max-width: 68vw;
+        }
+        @media (min-width: 768px) {
+            .site-logo img { height: 60px; }
+            .header-inner { min-height: 88px; padding: 16px 24px; }
+        }
+        .nav-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: var(--kfc-yellow);
+            color: var(--ink);
+            font-weight: 900;
+            font-size: 13px;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            text-decoration: none;
+            padding: 12px 18px;
+            min-height: 44px;
+            border-radius: var(--radius-sm);
+            box-shadow: 0 3px 0 0 var(--kfc-yellow-dark);
+            transition: background 220ms var(--ease), transform 140ms var(--ease), box-shadow 220ms var(--ease);
+            white-space: nowrap;
+        }
+        .nav-cta:hover {
+            background: var(--kfc-yellow-dark);
+            transform: translateY(-1px);
+            box-shadow: 0 4px 0 0 #C99100;
+            color: var(--ink);
+            text-decoration: none;
+        }
+        .nav-cta:focus-visible {
+            background: var(--kfc-yellow-dark);
+            outline: 3px solid var(--ink);
+            outline-offset: 2px;
+            color: var(--ink);
+            text-decoration: none;
+        }
+        .nav-cta:active {
+            transform: translateY(2px);
+            box-shadow: 0 1px 0 0 var(--kfc-yellow-dark);
+        }
+        .nav-cta svg { width: 14px; height: 14px; }
+        @media (max-width: 480px) {
+            .nav-cta__long { display: none; }
+            .nav-cta { padding: 10px 14px; font-size: 12px; }
+        }
+
+        /* ── Hero (full-screen with food image background) ── */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            padding: 140px 20px 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            overflow: hidden;
+            background:
+                linear-gradient(180deg, rgba(20, 0, 4, 0.45) 0%, rgba(60, 0, 12, 0.72) 60%, rgba(138, 0, 25, 0.95) 100%),
+                url('KFC_Box_Feasts_Items.jpg') center center / cover no-repeat;
+            color: var(--on-red);
+        }
+        .hero__inner {
+            position: relative;
+            z-index: 2;
+            max-width: 760px;
+            margin: 0 auto;
+        }
+
+        @keyframes rise {
+            from { opacity: 0; transform: translateY(14px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+        .rise {
+            opacity: 0;
+            animation: rise 700ms var(--ease) forwards;
+        }
+        .rise-1 { animation-delay: 100ms; }
+        .rise-2 { animation-delay: 220ms; }
+        .rise-3 { animation-delay: 340ms; }
+        .rise-4 { animation-delay: 460ms; }
+        .rise-5 { animation-delay: 580ms; }
+
+        .hero__eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--kfc-yellow);
+            color: var(--ink);
+            font-weight: 900;
+            font-size: 13px;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            padding: 8px 14px;
+            border-radius: 4px;
+            margin-bottom: 22px;
+            box-shadow: 0 2px 0 0 var(--kfc-yellow-dark);
+        }
+        .hero__eyebrow .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--kfc-red);
+            box-shadow: 0 0 0 0 rgba(228, 0, 43, 0.65);
+            animation: pulse-dot 1.6s ease-out infinite;
+        }
+        @keyframes pulse-dot {
+            0%   { box-shadow: 0 0 0 0 rgba(228, 0, 43, 0.65); }
+            70%  { box-shadow: 0 0 0 8px rgba(228, 0, 43, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(228, 0, 43, 0); }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .hero__eyebrow .dot { animation: none; }
+        }
+
+        .hero h1 {
+            font-size: clamp(40px, 9vw, 96px);
+            font-weight: 900;
+            line-height: 0.95;
+            letter-spacing: -0.025em;
+            text-transform: uppercase;
+            margin: 0 0 18px;
+            text-wrap: balance;
+            text-shadow: 0 4px 24px rgba(0, 0, 0, 0.5);
+        }
+        .hero h1 .accent { color: var(--kfc-yellow); }
+
+        .hero__sub {
+            font-size: clamp(17px, 2.4vw, 22px);
+            color: rgba(255, 250, 242, 0.92);
+            max-width: 580px;
+            margin: 0 auto 32px;
+            line-height: 1.45;
+            text-wrap: pretty;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+        }
+
+        .cta {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background: var(--kfc-yellow);
+            color: var(--ink);
+            font-size: clamp(17px, 2.2vw, 20px);
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            padding: 18px 32px;
+            min-height: 56px;
+            min-width: 240px;
+            border: 0;
+            border-radius: var(--radius-sm);
+            box-shadow: 0 4px 0 0 var(--kfc-yellow-dark), 0 10px 28px rgba(0, 0, 0, 0.4);
+            transition: background 220ms var(--ease), transform 140ms var(--ease), box-shadow 220ms var(--ease);
+            text-decoration: none;
+            cursor: pointer;
+            white-space: nowrap;
+        }
+        .cta:hover {
+            background: var(--kfc-yellow-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 0 0 #C99100, 0 14px 36px rgba(0, 0, 0, 0.45);
+            color: var(--ink);
+            text-decoration: none;
+        }
+        /* Keyboard focus ring — visible-but-not-loud, brand-tinted */
+        .cta:focus-visible {
+            background: var(--kfc-yellow-dark);
+            outline: 3px solid var(--ink);
+            outline-offset: 3px;
+            color: var(--ink);
+            text-decoration: none;
+        }
+        .cta:active {
+            transform: translateY(2px);
+            box-shadow: 0 2px 0 0 var(--kfc-yellow-dark), 0 6px 14px rgba(0, 0, 0, 0.35);
+        }
+        .cta__arrow { transition: transform 220ms var(--ease); }
+        .cta:hover .cta__arrow { transform: translateX(4px); }
+
+        .hero__meta {
+            margin-top: 18px;
+            font-size: 13px;
+            color: rgba(255, 250, 242, 0.85);
+            letter-spacing: 0.03em;
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+        .hero__meta span { display: inline-flex; align-items: center; gap: 6px; }
+        .hero__meta svg { width: 14px; height: 14px; }
+
+        /* Scroll cue at bottom of hero */
+        .hero__scroll {
+            position: absolute;
+            bottom: 32px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 3;
+            color: rgba(255, 250, 242, 0.7);
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            font-weight: 700;
+            text-align: center;
+        }
+        .hero__scroll-arrow {
+            display: block;
+            margin: 6px auto 0;
+            width: 20px;
+            height: 20px;
+            animation: scroll-bounce 1.8s ease-in-out infinite;
+        }
+        @keyframes scroll-bounce {
+            0%, 100% { transform: translateY(0); opacity: 0.7; }
+            50%      { transform: translateY(6px); opacity: 1; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .hero__scroll-arrow { animation: none; }
+        }
+
+        /* ── Main content (on KFC red background, white cards float over it) ── */
+        main {
+            padding: 56px 20px 40px;
+        }
+        .container {
+            max-width: 760px;
+            margin: 0 auto;
+        }
+
+        /* Countdown */
+        .countdown {
+            background: var(--ink);
+            color: var(--on-red);
+            border-radius: var(--radius-md);
+            padding: 22px 20px;
+            text-align: center;
+            box-shadow: var(--shadow-md);
+            margin-bottom: 28px;
+            border: 2px solid rgba(255, 199, 44, 0.6);
+        }
+        .countdown__label {
+            font-size: 12px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.18em;
+            color: var(--kfc-yellow);
+            margin-bottom: 10px;
+        }
+        .countdown__clock {
+            font-size: clamp(36px, 7vw, 52px);
+            font-weight: 900;
+            letter-spacing: 0.06em;
+            font-variant-numeric: tabular-nums;
+            line-height: 1;
+        }
+        .countdown__clock .sep { color: var(--kfc-yellow); margin: 0 4px; }
+
+        /* Offer Card — single white card, with a red inner panel for the Colonel
+           on the left so his backdrop isn't white. */
+        .offer-card {
+            background: var(--card);
+            color: var(--ink);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-card);
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 28px;
+            transition: transform 280ms var(--ease), box-shadow 280ms var(--ease);
+        }
+        .offer-card::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, var(--kfc-red), var(--kfc-yellow), var(--kfc-red));
+            z-index: 2;
+        }
+        @media (hover: hover) and (pointer: fine) {
+            .offer-card:hover {
+                transform: translateY(-3px);
+                box-shadow: 0 32px 70px rgba(89, 0, 16, 0.26), 0 8px 18px rgba(89, 0, 16, 0.14);
+            }
+        }
+
+        /* Inner red panel that holds the Colonel — visually anchors the GIF
+           with brand red instead of letting the white card swallow him. */
+        .offer-card__image {
+            background:
+                radial-gradient(circle at 30% 20%, rgba(255, 255, 255, 0.12), transparent 55%),
+                linear-gradient(180deg, var(--kfc-red) 0%, var(--kfc-red-dark) 100%);
+            padding: 32px 20px 18px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+        .offer-card__image img {
+            display: block;
+            width: 100%;
+            max-width: 280px;
+            height: auto;
+            filter:
+                drop-shadow(0 10px 22px rgba(0, 0, 0, 0.35))
+                drop-shadow(0 3px 8px rgba(0, 0, 0, 0.22));
+        }
+        /* Yellow accent stripe — sits on the red panel under the Colonel */
+        .offer-card__image::after {
+            content: "";
+            display: block;
+            width: 56px;
+            height: 4px;
+            margin-top: 14px;
+            background: var(--kfc-yellow);
+            border-radius: 2px;
+            box-shadow: 0 2px 0 0 var(--kfc-yellow-dark);
+        }
+
+        .offer-card__body {
+            padding: 36px 28px 32px;
+            text-align: center;
+            position: relative;
+        }
+        @media (min-width: 640px) {
+            .offer-card {
+                display: grid;
+                grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+                align-items: stretch;
+            }
+            .offer-card__image {
+                padding: 36px 24px 24px;
+            }
+            .offer-card__body {
+                padding: 40px 32px 36px;
+                align-self: center;
+            }
+        }
+        .offer-tag {
+            display: inline-block;
+            background: var(--kfc-red);
+            color: var(--on-red);
+            font-size: 12px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            padding: 6px 14px;
+            border-radius: 4px;
+            margin-bottom: 18px;
+        }
+        .offer-card__heading {
+            font-size: clamp(24px, 4.5vw, 32px);
+            font-weight: 900;
+            line-height: 1.05;
+            letter-spacing: -0.015em;
+            margin: 0 0 12px;
+            text-transform: uppercase;
+            text-wrap: balance;
+        }
+        .offer-card__sub {
+            font-size: 16px;
+            color: var(--ink-soft);
+            margin: 0 0 24px;
+            line-height: 1.45;
+            text-wrap: pretty;
+            max-width: 52ch;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .offer-card .cta {
+            background: var(--kfc-red);
+            color: var(--on-red);
+            box-shadow: 0 4px 0 0 var(--kfc-red-dark), var(--shadow-cta);
+            width: 100%;
+            max-width: 380px;
+        }
+        .offer-card .cta:hover {
+            background: var(--kfc-red-dark);
+            box-shadow: 0 6px 0 0 var(--kfc-red-deep), 0 14px 32px rgba(228, 0, 43, 0.45);
+            color: var(--on-red);
+        }
+        .offer-card .cta:focus-visible {
+            background: var(--kfc-red-dark);
+            outline: 3px solid var(--kfc-yellow);
+            outline-offset: 3px;
+            color: var(--on-red);
+        }
+        .offer-card .cta:active {
+            box-shadow: 0 2px 0 0 var(--kfc-red-dark), 0 6px 14px rgba(228, 0, 43, 0.35);
+        }
+        .offer-card__meta {
+            margin-top: 14px;
+            font-size: 13px;
+            color: var(--muted);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+        }
+
+        /* Trust signals (3 columns on red, white text) */
+        .trust {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin-bottom: 28px;
+        }
+        .trust__item {
+            background: rgba(255, 250, 242, 0.08);
+            border: 1px solid rgba(255, 250, 242, 0.18);
+            border-radius: var(--radius-sm);
+            padding: 14px 8px;
+            text-align: center;
+        }
+        .trust__icon {
+            width: 26px;
+            height: 26px;
+            color: var(--kfc-yellow);
+            margin: 0 auto 6px;
+            display: block;
+        }
+        .trust__label {
+            font-size: 11px;
+            font-weight: 800;
+            color: var(--on-red);
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            line-height: 1.2;
+        }
+        .trust__sub {
+            font-size: 10.5px;
+            color: rgba(255, 250, 242, 0.72);
+            margin-top: 3px;
+        }
+        @media (max-width: 480px) {
+            .trust { gap: 8px; }
+            .trust__item { padding: 12px 6px; }
+        }
+
+        /* Social proof — editorial pull-quote, no box, big stars + bold text */
+        .social-proof {
+            padding: 32px 8px 36px;
+            margin-bottom: 8px;
+            text-align: center;
+            color: var(--on-red);
+        }
+        .social-proof__stars {
+            color: var(--kfc-yellow);
+            font-size: clamp(34px, 6vw, 52px);
+            letter-spacing: 6px;
+            margin-bottom: 16px;
+            display: block;
+            line-height: 1;
+            text-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+        }
+        .social-proof__text {
+            font-size: clamp(20px, 3.6vw, 30px);
+            color: var(--on-red);
+            margin: 0 auto;
+            line-height: 1.3;
+            font-weight: 800;
+            letter-spacing: -0.01em;
+            max-width: 22ch;
+            text-wrap: balance;
+        }
+        .social-proof__text strong {
+            color: var(--kfc-yellow);
+            font-weight: 900;
+        }
+
+        /* Final CTA section */
+        .final-cta-section {
+            text-align: center;
+            padding: 16px 0 8px;
+        }
+        .final-cta-section .cta {
+            background: var(--kfc-yellow);
+            color: var(--ink);
+            box-shadow: 0 4px 0 0 var(--kfc-yellow-dark), 0 10px 28px rgba(0, 0, 0, 0.25);
+        }
+        .final-cta-section .cta:hover {
+            background: var(--kfc-yellow-dark);
+            box-shadow: 0 6px 0 0 #C99100, 0 14px 36px rgba(0, 0, 0, 0.3);
+            color: var(--ink);
+        }
+        .final-cta-section .cta:focus-visible {
+            background: var(--kfc-yellow-dark);
+            outline: 3px solid var(--on-red);
+            outline-offset: 3px;
+            color: var(--ink);
+        }
+        .final-cta-section__meta {
+            margin-top: 14px;
+            font-size: 13px;
+            color: rgba(255, 250, 242, 0.85);
+        }
+
+        /* Disclaimer + footer */
+        .disclaimer {
+            font-size: 11.5px;
+            color: rgba(255, 250, 242, 0.72);
+            text-align: center;
+            line-height: 1.55;
+            padding: 4px 0 14px;
+            max-width: 620px;
+            margin: 0 auto;
+            text-wrap: pretty;
+        }
+        footer {
+            background: var(--kfc-red-deep);
+            color: rgba(255, 250, 242, 0.78);
+            text-align: center;
+            padding: 28px 20px 36px;
+            font-size: 12.5px;
+        }
+        footer .links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 6px 20px;
+            margin-bottom: 12px;
+        }
+        footer a {
+            color: rgba(255, 250, 242, 0.88);
+            font-weight: 600;
+            padding: 10px 4px;
+            display: inline-block;
+            min-height: 44px;
+            line-height: 1.6;
+            position: relative;
+            text-decoration: none;
+        }
+        footer a::after {
+            content: "";
+            position: absolute;
+            left: 50%; right: 50%;
+            bottom: 8px;
+            height: 1.5px;
+            background: var(--on-red);
+            transition: left 220ms var(--ease), right 220ms var(--ease);
+        }
+        footer a:hover, footer a:focus-visible {
+            color: var(--on-red);
+            text-decoration: none;
+        }
+        footer a:hover::after, footer a:focus-visible::after {
+            left: 4px; right: 4px;
+        }
+        footer .copyright {
+            color: rgba(255, 250, 242, 0.6);
+            margin-top: 8px;
+            font-variant-numeric: tabular-nums;
+        }
+
+        /* Sticky mobile bottom CTA */
+        .sticky-cta {
+            display: none;
+            position: fixed;
+            bottom: 0; left: 0; right: 0;
+            padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+            background: rgba(228, 0, 43, 0.96);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            z-index: 40;
+            box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.25);
+            border-top: 1px solid rgba(255, 199, 44, 0.45);
+        }
+        .sticky-cta .cta {
+            font-size: 15px;
+            padding: 14px 20px;
+            min-height: 50px;
+            min-width: auto;
+            width: 100%;
+            max-width: none;
+        }
+        @media (max-width: 600px) {
+            .sticky-cta { display: block; }
+            main { padding-bottom: 96px; }
+            footer { padding-bottom: calc(36px + 90px); }
+        }
+
+        /* ── Preloader (full-screen "Looking for today's offers" overlay) ── */
+        .preloader {
+            position: fixed;
+            inset: 0;
+            z-index: 9999;
+            background: rgba(255, 254, 251, 0.98);
+            backdrop-filter: saturate(180%) blur(10px);
+            -webkit-backdrop-filter: saturate(180%) blur(10px);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 24px;
+            color: var(--ink);
+            transition: opacity 600ms var(--ease), visibility 0s linear 600ms;
+        }
+        .preloader.is-done {
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+        }
+        body.is-loading {
+            overflow: hidden;
+        }
+        .preloader__logo {
+            display: block;
+            height: 64px;
+            width: auto;
+            max-width: 70vw;
+            margin-bottom: 28px;
+            animation: preloader-pop 600ms var(--ease) both;
+        }
+        @keyframes preloader-pop {
+            from { opacity: 0; transform: translateY(-12px) scale(0.96); }
+            to   { opacity: 1; transform: translateY(0) scale(1); }
+        }
+        .preloader__spinner {
+            width: 44px;
+            height: 44px;
+            border: 3px solid rgba(19, 19, 19, 0.12);
+            border-top-color: var(--kfc-red);
+            border-radius: 50%;
+            animation: preloader-spin 800ms linear infinite;
+            margin-bottom: 22px;
+        }
+        @keyframes preloader-spin {
+            to { transform: rotate(360deg); }
+        }
+        .preloader__text {
+            font-size: 14px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.18em;
+            color: var(--ink);
+        }
+        .preloader__dots {
+            display: inline-block;
+            min-width: 1.5em;
+            text-align: left;
+        }
+        .preloader__dots span {
+            opacity: 0;
+            animation: preloader-dot 1.4s ease-in-out infinite;
+        }
+        .preloader__dots span:nth-child(1) { animation-delay: 0s; }
+        .preloader__dots span:nth-child(2) { animation-delay: 0.2s; }
+        .preloader__dots span:nth-child(3) { animation-delay: 0.4s; }
+        @keyframes preloader-dot {
+            0%, 80%, 100% { opacity: 0; }
+            40%           { opacity: 1; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .preloader__logo,
+            .preloader__spinner,
+            .preloader__dots span { animation: none; }
+            .preloader__dots span { opacity: 1; }
+        }
+
+        /* Scroll-reveal */
+        .reveal {
+            opacity: 0;
+            transform: translateY(28px);
+            transition: opacity 700ms var(--ease), transform 700ms var(--ease);
+            will-change: opacity, transform;
+        }
+        .reveal.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .rise, .reveal, .reveal.is-visible {
+                opacity: 1;
+                transform: none;
+                animation: none;
+                transition: none;
+            }
+        }
+    </style>
+</head>
+<body class="is-loading">
+
+    <!-- Preloader: full-screen splash while we "find" today's offer -->
+    <div class="preloader" id="preloader" aria-live="polite" aria-busy="true">
+        <img class="preloader__logo" src="samplekings_logo.png" alt="SampleKings" width="1850" height="511">
+        <div class="preloader__spinner" aria-hidden="true"></div>
+        <p class="preloader__text">
+            Looking for today's offers<span class="preloader__dots" aria-hidden="true"><span>.</span><span>.</span><span>.</span></span>
+        </p>
+    </div>
+
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- Sticky header (KFC red w/ logo + yellow nav CTA) -->
+    <header class="site-header" role="banner">
+        <div class="header-inner">
+            <span class="site-logo" role="img" aria-label="SampleKings">
+                <img src="samplekings_logo.png" alt="" width="1850" height="511" fetchpriority="high" decoding="async">
+            </span>
+            <a class="nav-cta" href="https://pushnami.everflowclient.io/offers/18265" target="_blank" rel="sponsored noopener" aria-label="Claim KFC reward">
+                Claim<span class="nav-cta__long">&nbsp;Now</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+            </a>
+        </div>
+    </header>
+
+    <!-- HERO: full-screen KFC food image with dark overlay -->
+    <section class="hero" aria-labelledby="hero-headline">
+        <div class="hero__inner">
+            <span class="hero__eyebrow rise rise-1">
+                <span class="dot" aria-hidden="true"></span>
+                Today's Top Offer
+            </span>
+            <h1 id="hero-headline" class="rise rise-2">Free <span class="accent">KFC</span> Today</h1>
+            <p class="hero__sub rise rise-3">A new featured offer drops every day. Today's pick is hot, finger-lickin' good, and yours to claim before the clock runs out.</p>
+            <a class="cta rise rise-4" href="https://pushnami.everflowclient.io/offers/18265" target="_blank" rel="sponsored noopener" id="primary-cta">
+                <span>Claim My KFC Reward</span>
+                <svg class="cta__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+            </a>
+            <div class="hero__meta rise rise-5">
+                <span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                    Secure
+                </span>
+                <span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                    100% Free
+                </span>
+                <span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                    Limited time
+                </span>
+            </div>
+        </div>
+
+        <div class="hero__scroll" aria-hidden="true">
+            Scroll
+            <svg class="hero__scroll-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </div>
+    </section>
+
+    <main id="main">
+        <div class="container">
+
+            <!-- Countdown -->
+            <section class="countdown reveal" role="timer" aria-live="polite" aria-label="Time left to claim today's offer">
+                <div class="countdown__label">Time Left to Claim</div>
+                <div class="countdown__clock">
+                    <span id="cd-min">02</span><span class="sep">:</span><span id="cd-sec">00</span>
+                </div>
+            </section>
+
+            <!-- Offer card -->
+            <section class="offer-card reveal" aria-labelledby="offer-heading">
+                <div class="offer-card__image">
+                    <img src="kfc_colonel.gif" alt="Colonel Sanders, KFC mascot" width="1024" height="768">
+                </div>
+                <div class="offer-card__body">
+                    <span class="offer-tag">Today's Featured Reward</span>
+                    <h2 id="offer-heading" class="offer-card__heading">Get the bucket. On us.</h2>
+                    <p class="offer-card__sub">Tap the button below to claim your reward. Finger-lickin' good, while supplies last.</p>
+                    <a class="cta" href="https://pushnami.everflowclient.io/offers/18265" target="_blank" rel="sponsored noopener">
+                        <span>Claim KFC Now</span>
+                        <svg class="cta__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+                    </a>
+                    <p class="offer-card__meta">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                        Secure &middot; No purchase necessary &middot; 100% free
+                    </p>
+                </div>
+            </section>
+
+            <!-- Trust signals -->
+            <section class="trust reveal" aria-label="Trust signals">
+                <div class="trust__item">
+                    <svg class="trust__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    <div class="trust__label">SSL Secure</div>
+                    <div class="trust__sub">256-bit encryption</div>
+                </div>
+                <div class="trust__item">
+                    <svg class="trust__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="9 12 11 14 15 10"/></svg>
+                    <div class="trust__label">Verified</div>
+                    <div class="trust__sub">Brand partners</div>
+                </div>
+                <div class="trust__item">
+                    <svg class="trust__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                    <div class="trust__label">Privacy First</div>
+                    <div class="trust__sub">We never sell data</div>
+                </div>
+            </section>
+
+            <!-- Social proof -->
+            <section class="social-proof reveal" aria-label="Customer rating">
+                <span class="social-proof__stars" aria-label="5 out of 5 stars">★★★★★</span>
+                <p class="social-proof__text"><strong>Loved by thousands</strong> of daily deal hunters. New offers every 24 hours from the brands you love.</p>
+            </section>
+
+            <!-- Final CTA -->
+            <section class="final-cta-section reveal">
+                <a class="cta" href="https://pushnami.everflowclient.io/offers/18265" target="_blank" rel="sponsored noopener" aria-label="Yes claim my KFC reward">
+                    <span>Yes, Claim My Reward</span>
+                    <svg class="cta__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+                </a>
+                <p class="final-cta-section__meta">Free entry &middot; Limited offers per day</p>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Sticky mobile-only bottom CTA -->
+    <div class="sticky-cta" aria-hidden="false">
+        <a class="cta" href="https://pushnami.everflowclient.io/offers/18265" target="_blank" rel="sponsored noopener" aria-label="Claim KFC offer">
+            <span>Claim KFC Now</span>
+            <svg class="cta__arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+        </a>
+    </div>
+
+    <footer>
+        <div class="links">
+            <a href="https://info.thedimepress.com/terms-conditions/" target="_blank" rel="noopener">Terms &amp; Conditions</a>
+            <a href="https://info.thedimepress.com/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a>
+        </div>
+        <p class="disclaimer">
+            TheDimePress is supported by its users. When you click links on our site, we may earn an affiliate commission. This offer is provided by a third-party advertiser and is subject to their terms and availability. TheDimePress is not affiliated with, endorsed by, or sponsored by KFC Corporation. KFC and all related trademarks are the property of their respective owners.
+        </p>
+        <div class="copyright">&copy; 2026 TheDimePress.com &middot; All rights reserved.</div>
+    </footer>
+
+    <script>
+        // Preloader: dismiss once the page is loaded AND a minimum dramatic hold has elapsed.
+        // (If page is already cached, we still hold ~1.6s so the user sees "Looking for today's offers...".)
+        (function () {
+            var preloader = document.getElementById('preloader');
+            if (!preloader) return;
+            var MIN_HOLD_MS = 1600;
+            var t0 = Date.now();
+            function dismiss() {
+                preloader.classList.add('is-done');
+                document.body.classList.remove('is-loading');
+                preloader.setAttribute('aria-busy', 'false');
+            }
+            function trigger() {
+                var elapsed = Date.now() - t0;
+                var remaining = Math.max(0, MIN_HOLD_MS - elapsed);
+                setTimeout(dismiss, remaining);
+            }
+            if (document.readyState === 'complete') {
+                trigger();
+            } else {
+                window.addEventListener('load', trigger);
+            }
+            // Safety net: dismiss after 5s no matter what
+            setTimeout(dismiss, 5000);
+        })();
+
+        // Countdown — 2:00 → 0:00, persists in sessionStorage so refresh doesn't reset
+        (function () {
+            var KEY = 'tdp-offer-deadline';
+            var DURATION_MS = 2 * 60 * 1000;
+            var minEl = document.getElementById('cd-min');
+            var secEl = document.getElementById('cd-sec');
+            if (!minEl || !secEl) return;
+
+            var deadline = parseInt(sessionStorage.getItem(KEY) || '0', 10);
+            var now = Date.now();
+            if (!deadline || deadline < now) {
+                deadline = now + DURATION_MS;
+                try { sessionStorage.setItem(KEY, String(deadline)); } catch (e) {}
+            }
+            function pad(n) { return n < 10 ? '0' + n : '' + n; }
+            function tick() {
+                var diff = deadline - Date.now();
+                if (diff <= 0) { minEl.textContent = '00'; secEl.textContent = '00'; return; }
+                var total = Math.floor(diff / 1000);
+                minEl.textContent = pad(Math.floor(total / 60));
+                secEl.textContent = pad(total % 60);
+                requestAnimationFrame(function () { setTimeout(tick, 250); });
+            }
+            tick();
+        })();
+
+        // Scroll-reveal sections via IntersectionObserver
+        (function () {
+            var nodes = document.querySelectorAll('.reveal');
+            if (!nodes.length) return;
+            if (!('IntersectionObserver' in window) ||
+                (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+                nodes.forEach(function (n) { n.classList.add('is-visible'); });
+                return;
+            }
+            var io = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        io.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.15, rootMargin: '0px 0px -8% 0px' });
+            nodes.forEach(function (n) { io.observe(n); });
+        })();
+    </script>
+</body>
+</html>
